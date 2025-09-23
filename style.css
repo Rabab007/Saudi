@@ -1,0 +1,140 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #233D2D;
+}
+.card {
+    
+  width: 550px;
+  height: 350px;
+  position: absolute;
+  margin: auto;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  -webkit-perspective: 1200px;
+  perspective: 1200px;
+  transition: 1s;
+}
+.card:hover {
+  transform: rotate(-5deg);
+}
+.card:hover .outside {
+  transform: rotateY(-130deg);
+}
+.outside,
+.inside {
+    
+  height: 100%;
+  width: 50%;
+  position: absolute;
+  left: 50.1%;
+}
+.inside {
+    
+  background: linear-gradient(to right, #e7e7e7, #ffffff 30%);
+  line-height: 3;
+  padding: 0 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  left: 50%;
+    font-family: "Aref Ruqaa", serif;
+  font-weight: 400;
+  font-style: normal; 
+  font-size: 21px;
+}
+
+
+.outside {
+    
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  z-index: 1;
+  transform-origin: left;
+  transition: 2s;
+  cursor: pointer;
+}
+.front,
+.back {
+    
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform: rotateX(0deg);
+}
+.front {
+ 
+  background-image: url("cover.jpg"); 
+  background-size: cover;             
+  background-position: center;       
+  background-repeat: no-repeat;       
+  height: 100%;
+width:100%;
+}
+.back {
+    
+  transform: rotateY(180deg);
+  background: linear-gradient(to left, #e7e7e7, #ffffff 30%);
+}
+.back {
+  transform: rotateY(180deg);
+  background: linear-gradient(to left, #e7e7e7, #ffffff 30%);
+  position: relative;           
+  overflow: hidden;             
+}
+
+.left-stamp {
+  position: absolute;
+  left: 30px;                   
+  top: 50%;                     
+  transform: translateY(-50%);  
+  width: 200px;                 
+  height: auto;
+  pointer-events: none;         
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  margin-top: 40px;
+}
+
+
+.my-btn {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  font-size: 30px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #16421d;
+  cursor: pointer;
+  transition: 0.3s ease;
+  transform: translateY(-30px); 
+}
+
+.my-btn:hover {
+  background-color: #d7ffdb;
+  transform: scale(1.05);
+}
+.arrow {
+  font-size: 50px;
+  color: #ffffff;
+  position: absolute;
+  left: 1000px;   
+  top: 50%;
+  transform: scale(1.05);
+}
+
